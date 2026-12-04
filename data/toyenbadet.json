@@ -5894,5 +5894,13 @@
     "visitorsIn": 84,
     "visitorsOut": 0,
     "capacityStatus": "good"
+  },
+  {
+    "timestamp": "2026-12-04T15:50:06Z",
+    "datelong": 1796399411394,
+    "current": 261,
+    "visitorsIn": 835,
+    "visitorsOut": 574,
+    "capacityStatus": "good"
   }
 ]
